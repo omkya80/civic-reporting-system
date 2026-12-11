@@ -1,0 +1,17 @@
+node_modules/
+**/node_modules/
+
+uploads/
+**/uploads/
+
+.env
+**/.env
+
+ai-service/dataset/
+
+*.h5
+
+dist/
+build/
+
+.vscode/
